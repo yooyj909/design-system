@@ -7,7 +7,7 @@ const Cell = ({ children, span }: { children: React.ReactNode; span?: number }) 
     padding: '0.75rem',
     background: 'var(--color-bg-brand-light)',
     color: 'var(--color-text-brand-subtle)',
-    borderRadius: 'var(--radius-md)',
+    borderRadius: 'var(--radius-200)',
     fontSize: 'var(--text-sm)',
     fontWeight: 'var(--font-medium)',
     textAlign: 'center',

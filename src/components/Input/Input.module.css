@@ -1,7 +1,7 @@
 .wrapper {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--spacing-50);
   width: 100%;
 }
 
@@ -29,7 +29,7 @@
   color: var(--color-text-primary);
   background-color: var(--color-bg-canvas);
   border: 1.5px solid var(--color-border-strong);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-200);
   outline: none;
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
 }
@@ -50,9 +50,9 @@
 }
 
 /* Sizes */
-.sm .input { padding: var(--space-1) var(--space-3); height: 2rem; font-size: var(--text-xs); }
-.md .input { padding: var(--space-2) var(--space-3); height: 2.5rem; }
-.lg .input { padding: var(--space-3) var(--space-4); height: 3rem; font-size: var(--text-base); }
+.sm .input { padding: var(--spacing-50) var(--spacing-150); height: 2rem; font-size: var(--text-xs); }
+.md .input { padding: var(--spacing-100) var(--spacing-150); height: 2.5rem; }
+.lg .input { padding: var(--spacing-150) var(--spacing-200); height: 3rem; font-size: var(--text-base); }
 
 /* Error state */
 .error .input {
@@ -93,5 +93,5 @@
   pointer-events: none;
 }
 
-.leadingIcon { left: var(--space-3); }
-.trailingIcon { right: var(--space-3); }
+.leadingIcon { left: var(--spacing-150); }
+.trailingIcon { right: var(--spacing-150); }

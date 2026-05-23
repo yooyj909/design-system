@@ -12,7 +12,7 @@ export function ContainerPage() {
               <div style={{ fontSize: 'var(--text-xs)', color: 'var(--color-text-placeholder)', marginBottom: 4 }}>
                 {size} — max-width: {size === 'sm' ? '640px' : size === 'md' ? '768px' : size === 'lg' ? '1024px' : '1280px'}
               </div>
-              <Container size={size} centered={false} style={{ background: 'var(--color-bg-brand-light)', padding: '0.5rem', borderRadius: 'var(--radius-md)' }}>
+              <Container size={size} centered={false} style={{ background: 'var(--color-bg-brand-light)', padding: '0.5rem', borderRadius: 'var(--radius-200)' }}>
                 <span style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-brand-subtle)', fontWeight: 'var(--font-medium)' }}>
                   Container {size}
                 </span>

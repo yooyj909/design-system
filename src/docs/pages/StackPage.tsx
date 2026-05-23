@@ -7,7 +7,7 @@ const Box = ({ children, style }: { children: React.ReactNode; style?: React.CSS
     padding: '0.5rem 1rem',
     background: 'var(--color-bg-brand-light)',
     color: 'var(--color-text-brand-subtle)',
-    borderRadius: 'var(--radius-md)',
+    borderRadius: 'var(--radius-200)',
     fontSize: 'var(--text-sm)',
     fontWeight: 'var(--font-medium)',
     ...style,

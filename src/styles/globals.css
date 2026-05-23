@@ -264,30 +264,37 @@
   --leading-relaxed: 1.625;
 
   /* ============================================================
-     SPACING
+     SPACING  (Source of Truth: Figma MDS)
      ============================================================ */
-  --space-1:  0.25rem;
-  --space-2:  0.5rem;
-  --space-3:  0.75rem;
-  --space-4:  1rem;
-  --space-5:  1.25rem;
-  --space-6:  1.5rem;
-  --space-8:  2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --space-24: 6rem;
+  --spacing-0:   0px;
+  --spacing-25:  0.125rem;  /* 2px  */
+  --spacing-50:  0.25rem;   /* 4px  */
+  --spacing-75:  0.375rem;  /* 6px  */
+  --spacing-100: 0.5rem;    /* 8px  */
+  --spacing-150: 0.75rem;   /* 12px */
+  --spacing-200: 1rem;      /* 16px */
+  --spacing-250: 1.25rem;   /* 20px */
+  --spacing-300: 1.5rem;    /* 24px */
+  --spacing-400: 2rem;      /* 32px */
+  --spacing-500: 2.5rem;    /* 40px */
+  --spacing-600: 3rem;      /* 48px */
+  --spacing-700: 3.5rem;    /* 56px */
+  --spacing-800: 4rem;      /* 64px */
+  --spacing-900: 4.5rem;    /* 72px */
 
   /* ============================================================
-     BORDER RADIUS
+     BORDER RADIUS  (Source of Truth: Figma MDS)
      ============================================================ */
-  --radius-sm:   0.125rem;
-  --radius-base: 0.25rem;
-  --radius-md:   0.375rem;
-  --radius-lg:   0.5rem;
-  --radius-xl:   0.75rem;
-  --radius-2xl:  1rem;
+  --radius-0:    0px;
+  --radius-50:   0.125rem;  /* 2px  */
+  --radius-100:  0.25rem;   /* 4px  */
+  --radius-200:  0.375rem;  /* 6px  */
+  --radius-300:  0.5rem;    /* 8px  */
+  --radius-400:  0.75rem;   /* 12px */
+  --radius-500:  1rem;      /* 16px */
+  --radius-600:  1.25rem;   /* 20px */
+  --radius-700:  1.5rem;    /* 24px */
+  --radius-800:  2rem;      /* 32px */
   --radius-full: 9999px;
 
   /* ============================================================

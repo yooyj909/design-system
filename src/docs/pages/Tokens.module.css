@@ -1,16 +1,16 @@
-.colorGroup { margin-bottom: var(--space-6); }
+.colorGroup { margin-bottom: var(--spacing-300); }
 
 .colorGroupLabel {
   font-size: var(--text-sm);
   font-weight: var(--font-semibold);
   color: var(--color-text-secondary);
-  margin-bottom: var(--space-3);
+  margin-bottom: var(--spacing-150);
 }
 
 .colorRow {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: var(--spacing-100);
 }
 
 .colorSwatch {
@@ -24,7 +24,7 @@
 .swatchColor {
   width: 48px;
   height: 48px;
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-300);
   border: 1px solid rgb(0 0 0 / 0.08);
 }
 
@@ -47,14 +47,14 @@
 .typeTable {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spacing-200);
 }
 
 .typeRow {
   display: flex;
   align-items: center;
-  gap: var(--space-6);
-  padding: var(--space-3) 0;
+  gap: var(--spacing-300);
+  padding: var(--spacing-150) 0;
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
@@ -70,7 +70,7 @@
   font-size: var(--text-xs);
   background-color: var(--color-bg-subtle);
   padding: 2px 6px;
-  border-radius: var(--radius-base);
+  border-radius: var(--radius-100);
   color: var(--color-text-brand-subtle);
 }
 
@@ -88,13 +88,13 @@
 .spacingList {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spacing-150);
 }
 
 .spacingRow {
   display: flex;
   align-items: center;
-  gap: var(--space-4);
+  gap: var(--spacing-200);
 }
 
 .spacingVar {
@@ -102,7 +102,7 @@
   font-size: var(--text-xs);
   background-color: var(--color-bg-subtle);
   padding: 2px 6px;
-  border-radius: var(--radius-base);
+  border-radius: var(--radius-100);
   color: var(--color-text-brand-subtle);
   min-width: 100px;
 }

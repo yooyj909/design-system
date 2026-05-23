@@ -75,7 +75,37 @@ const typographyScale = [
   { name: '5xl', size: '48px', var: '--text-5xl' },
 ];
 
-const spacingScale = [1, 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24];
+const spacingScale = [
+  { name: '--spacing-0',   px: '0px' },
+  { name: '--spacing-25',  px: '2px' },
+  { name: '--spacing-50',  px: '4px' },
+  { name: '--spacing-75',  px: '6px' },
+  { name: '--spacing-100', px: '8px' },
+  { name: '--spacing-150', px: '12px' },
+  { name: '--spacing-200', px: '16px' },
+  { name: '--spacing-250', px: '20px' },
+  { name: '--spacing-300', px: '24px' },
+  { name: '--spacing-400', px: '32px' },
+  { name: '--spacing-500', px: '40px' },
+  { name: '--spacing-600', px: '48px' },
+  { name: '--spacing-700', px: '56px' },
+  { name: '--spacing-800', px: '64px' },
+  { name: '--spacing-900', px: '72px' },
+];
+
+const radiusScale = [
+  { name: '--radius-0',    px: '0px' },
+  { name: '--radius-50',   px: '2px' },
+  { name: '--radius-100',  px: '4px' },
+  { name: '--radius-200',  px: '6px' },
+  { name: '--radius-300',  px: '8px' },
+  { name: '--radius-400',  px: '12px' },
+  { name: '--radius-500',  px: '16px' },
+  { name: '--radius-600',  px: '20px' },
+  { name: '--radius-700',  px: '24px' },
+  { name: '--radius-800',  px: '32px' },
+  { name: '--radius-full', px: '9999px' },
+];
 
 export function Tokens() {
   return (
@@ -119,16 +149,36 @@ export function Tokens() {
 
       <Section title="Spacing">
         <div className={styles.spacingList}>
-          {spacingScale.map((n) => (
-            <div key={n} className={styles.spacingRow}>
-              <code className={styles.spacingVar}>--space-{n}</code>
-              <span className={styles.spacingValue}>{n * 4}px</span>
+          {spacingScale.map((s) => (
+            <div key={s.name} className={styles.spacingRow}>
+              <code className={styles.spacingVar}>{s.name}</code>
+              <span className={styles.spacingValue}>{s.px}</span>
               <div className={styles.spacingBar}>
                 <div
                   className={styles.spacingFill}
-                  style={{ width: `var(--space-${n})`, height: `var(--space-${n})` }}
+                  style={{ width: `var(${s.name})`, height: 'var(--spacing-100)' }}
                 />
               </div>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section title="Border Radius">
+        <div className={styles.spacingList}>
+          {radiusScale.map((r) => (
+            <div key={r.name} className={styles.spacingRow}>
+              <code className={styles.spacingVar}>{r.name}</code>
+              <span className={styles.spacingValue}>{r.px}</span>
+              <div
+                style={{
+                  width: 40,
+                  height: 40,
+                  background: 'var(--color-bg-brand-light)',
+                  borderRadius: `var(${r.name})`,
+                  flexShrink: 0,
+                }}
+              />
             </div>
           ))}
         </div>

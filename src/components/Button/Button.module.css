@@ -2,9 +2,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
+  gap: var(--spacing-100);
   border: none;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-200);
   font-family: var(--font-sans);
   font-weight: var(--font-medium);
   line-height: 1;
@@ -22,19 +22,19 @@
 
 /* Sizes */
 .sm {
-  padding: var(--space-2) var(--space-3);
+  padding: var(--spacing-100) var(--spacing-150);
   font-size: var(--text-sm);
   height: 2rem;
 }
 
 .md {
-  padding: var(--space-2) var(--space-4);
+  padding: var(--spacing-100) var(--spacing-200);
   font-size: var(--text-sm);
   height: 2.5rem;
 }
 
 .lg {
-  padding: var(--space-3) var(--space-6);
+  padding: var(--spacing-150) var(--spacing-300);
   font-size: var(--text-base);
   height: 3rem;
 }
