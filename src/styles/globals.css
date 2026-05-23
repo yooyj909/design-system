@@ -1,108 +1,242 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 /* ============================================================
-   LAYER 1: PRIMITIVE TOKENS
+   LAYER 1: PRIMITIVE TOKENS  (Source of Truth: Figma MDS)
    원시값 — 컴포넌트에서 직접 사용 금지.
    Semantic 토큰을 통해서만 참조할 것.
    ============================================================ */
 :root {
-  /* Brand (Blue) */
-  --primitive-brand-50: #eff6ff;
-  --primitive-brand-100: #dbeafe;
-  --primitive-brand-200: #bfdbfe;
-  --primitive-brand-500: #3b82f6;
-  --primitive-brand-600: #2563eb;
-  --primitive-brand-700: #1d4ed8;
-  --primitive-brand-800: #1e40af;
 
-  /* Neutral */
-  --primitive-neutral-0: #ffffff;
-  --primitive-neutral-50: #f9fafb;
-  --primitive-neutral-100: #f3f4f6;
-  --primitive-neutral-200: #e5e7eb;
-  --primitive-neutral-300: #d1d5db;
-  --primitive-neutral-400: #9ca3af;
-  --primitive-neutral-500: #6b7280;
-  --primitive-neutral-600: #4b5563;
-  --primitive-neutral-700: #374151;
-  --primitive-neutral-800: #1f2937;
-  --primitive-neutral-900: #111827;
+  /* White */
+  --primitive-white-5:   #ffffff0d;
+  --primitive-white-8:   #ffffff14;
+  --primitive-white-10:  #ffffff1a;
+  --primitive-white-15:  #ffffff26;
+  --primitive-white-20:  #ffffff33;
+  --primitive-white-30:  #ffffff4d;
+  --primitive-white-40:  #ffffff66;
+  --primitive-white-50:  #ffffff80;
+  --primitive-white-60:  #ffffff99;
+  --primitive-white-70:  #ffffffb2;
+  --primitive-white-80:  #ffffffcc;
+  --primitive-white-90:  #ffffffe5;
+  --primitive-white-100: #ffffff;
 
-  /* Status */
-  --primitive-success-50: #f0fdf4;
-  --primitive-success-500: #22c55e;
-  --primitive-success-700: #15803d;
+  /* Black */
+  --primitive-black-5:   #0000000d;
+  --primitive-black-8:   #00000014;
+  --primitive-black-10:  #0000001a;
+  --primitive-black-15:  #00000026;
+  --primitive-black-20:  #00000033;
+  --primitive-black-30:  #0000004d;
+  --primitive-black-40:  #00000066;
+  --primitive-black-50:  #00000080;
+  --primitive-black-60:  #00000099;
+  --primitive-black-70:  #000000b2;
+  --primitive-black-80:  #000000cc;
+  --primitive-black-100: #000000;
 
-  --primitive-warning-50: #fffbeb;
-  --primitive-warning-500: #f59e0b;
-  --primitive-warning-700: #b45309;
+  /* Neutral (warm gray) */
+  --primitive-neutral-50:  #fafafa;
+  --primitive-neutral-100: #f5f5f5;
+  --primitive-neutral-200: #e5e5e5;
+  --primitive-neutral-300: #d4d4d4;
+  --primitive-neutral-400: #a3a3a3;
+  --primitive-neutral-500: #737373;
+  --primitive-neutral-600: #525252;
+  --primitive-neutral-700: #262626;
+  --primitive-neutral-800: #262626;
+  --primitive-neutral-900: #171717;
+  --primitive-neutral-950: #0a0a0a;
 
-  --primitive-error-50: #fef2f2;
-  --primitive-error-500: #ef4444;
-  --primitive-error-700: #b91c1c;
+  /* Cool Neutral (blue-tinted gray) */
+  --primitive-cool-neutral-50:  #f9fafb;
+  --primitive-cool-neutral-100: #f3f4f6;
+  --primitive-cool-neutral-200: #e5e7eb;
+  --primitive-cool-neutral-300: #d1d5db;
+  --primitive-cool-neutral-400: #9ca3af;
+  --primitive-cool-neutral-500: #6b7280;
+  --primitive-cool-neutral-600: #4b5563;
+  --primitive-cool-neutral-700: #374151;
+  --primitive-cool-neutral-800: #1f2937;
+  --primitive-cool-neutral-900: #111827;
+  --primitive-cool-neutral-950: #0a0e17;
 
-  --primitive-info-50: #eff6ff;
-  --primitive-info-500: #3b82f6;
-  --primitive-info-700: #1d4ed8;
+  /* Red */
+  --primitive-red-50:  #fef2f2;
+  --primitive-red-100: #fee2e2;
+  --primitive-red-200: #fecaca;
+  --primitive-red-300: #fca5a5;
+  --primitive-red-400: #f87171;
+  --primitive-red-500: #ef4444;
+  --primitive-red-600: #dc2626;
+  --primitive-red-700: #b91c1c;
+  --primitive-red-800: #991b1b;
+  --primitive-red-900: #7f1d1d;
+  --primitive-red-950: #450a0a;
+
+  /* Orange */
+  --primitive-orange-50:  #fff7ed;
+  --primitive-orange-100: #ffedd5;
+  --primitive-orange-200: #fed7aa;
+  --primitive-orange-300: #fdba74;
+  --primitive-orange-400: #fb923c;
+  --primitive-orange-500: #f97316;
+  --primitive-orange-600: #ea580c;
+  --primitive-orange-700: #c2410c;
+  --primitive-orange-800: #9a3412;
+  --primitive-orange-900: #7c2d12;
+  --primitive-orange-950: #431407;
+
+  /* Yellow */
+  --primitive-yellow-50:  #fefce8;
+  --primitive-yellow-100: #fef9c3;
+  --primitive-yellow-200: #fef08a;
+  --primitive-yellow-300: #fde047;
+  --primitive-yellow-400: #facc15;
+  --primitive-yellow-500: #eab308;
+  --primitive-yellow-600: #ca8a04;
+  --primitive-yellow-700: #a16207;
+  --primitive-yellow-800: #854d0e;
+  --primitive-yellow-900: #713f12;
+  --primitive-yellow-950: #422006;
+
+  /* Green */
+  --primitive-green-50:  #f0fdf4;
+  --primitive-green-100: #dcfce7;
+  --primitive-green-200: #bbf7d0;
+  --primitive-green-300: #86efac;
+  --primitive-green-400: #4ade80;
+  --primitive-green-500: #22c55e;
+  --primitive-green-600: #16a34a;
+  --primitive-green-700: #15803d;
+  --primitive-green-800: #166534;
+  --primitive-green-900: #14532d;
+  --primitive-green-950: #052e16;
+
+  /* Cyan */
+  --primitive-cyan-50:  #f7feff;
+  --primitive-cyan-100: #cffafe;
+  --primitive-cyan-200: #b5f4ff;
+  --primitive-cyan-300: #8aedff;
+  --primitive-cyan-400: #57dff7;
+  --primitive-cyan-500: #28d0ed;
+  --primitive-cyan-600: #00bdde;
+  --primitive-cyan-700: #0098b2;
+  --primitive-cyan-800: #006f82;
+  --primitive-cyan-900: #004854;
+  --primitive-cyan-950: #00252b;
+
+  /* Sky */
+  --primitive-sky-50:  #f0f9ff;
+  --primitive-sky-100: #e0f2fe;
+  --primitive-sky-200: #bae6fd;
+  --primitive-sky-300: #7dd3fc;
+  --primitive-sky-400: #38bdf8;
+  --primitive-sky-500: #0ea5e9;
+  --primitive-sky-600: #0284c7;
+  --primitive-sky-700: #0369a1;
+  --primitive-sky-800: #035480;
+  --primitive-sky-900: #064163;
+  --primitive-sky-950: #083047;
+
+  /* Blue */
+  --primitive-blue-50:  #eff6ff;
+  --primitive-blue-100: #dbeafe;
+  --primitive-blue-200: #bfdbfe;
+  --primitive-blue-300: #93c5fd;
+  --primitive-blue-400: #60a5fa;
+  --primitive-blue-500: #3b82f6;
+  --primitive-blue-600: #2563eb;
+  --primitive-blue-700: #1d4ed8;
+  --primitive-blue-800: #1e40af;
+  --primitive-blue-900: #1e3a8a;
+  --primitive-blue-950: #172554;
+
+  /* Violet */
+  --primitive-violet-50:  #f5f3ff;
+  --primitive-violet-100: #ede9fe;
+  --primitive-violet-200: #ddd6fe;
+  --primitive-violet-300: #c4b5fd;
+  --primitive-violet-400: #a78bfa;
+  --primitive-violet-500: #8b5cf6;
+  --primitive-violet-600: #7c3aed;
+  --primitive-violet-700: #6d28d9;
+  --primitive-violet-800: #5b21b6;
+  --primitive-violet-900: #2e1065;
+  --primitive-violet-950: #1e1b4b;
+
+  /* Pink */
+  --primitive-pink-50:  #fdf2f8;
+  --primitive-pink-100: #fce7f3;
+  --primitive-pink-200: #fbcfe8;
+  --primitive-pink-300: #f9a8d4;
+  --primitive-pink-400: #f472b6;
+  --primitive-pink-500: #ec4899;
+  --primitive-pink-600: #db2777;
+  --primitive-pink-700: #be185d;
+  --primitive-pink-800: #9d174d;
+  --primitive-pink-900: #831843;
+  --primitive-pink-950: #500724;
 }
 
 /* ============================================================
-   LAYER 2: SEMANTIC TOKENS
+   LAYER 2: SEMANTIC TOKENS  (placeholder — 추후 확정 예정)
    의미 기반 토큰 — 컴포넌트에서 사용하는 유일한 색상 토큰.
    ============================================================ */
 :root {
   /* --- Background --- */
-  --color-bg-canvas: var(--primitive-neutral-0);       /* 페이지 배경 */
-  --color-bg-default: var(--primitive-neutral-50);     /* 카드, 입력 기본 배경 */
-  --color-bg-subtle: var(--primitive-neutral-100);     /* hover, 비활성 영역 */
-  --color-bg-muted: var(--primitive-neutral-200);      /* 강조된 비활성 영역 */
-  --color-bg-brand-subtle: var(--primitive-brand-50);  /* 브랜드 연한 배경 */
-  --color-bg-brand-light: var(--primitive-brand-100);  /* 포커스 링, 선택 배경 */
-  --color-bg-selected: var(--primitive-brand-50);      /* 활성/선택된 항목 */
+  --color-bg-canvas:       var(--primitive-white-100);
+  --color-bg-default:      var(--primitive-cool-neutral-50);
+  --color-bg-subtle:       var(--primitive-cool-neutral-100);
+  --color-bg-muted:        var(--primitive-cool-neutral-200);
+  --color-bg-brand-subtle: var(--primitive-blue-50);
+  --color-bg-brand-light:  var(--primitive-blue-100);
+  --color-bg-selected:     var(--primitive-blue-50);
 
   /* --- Border --- */
-  --color-border-subtle: var(--primitive-neutral-100);    /* 내부 구분선 */
-  --color-border-default: var(--primitive-neutral-200);   /* 카드, 기본 테두리 */
-  --color-border-strong: var(--primitive-neutral-300);    /* 입력 테두리 */
-  --color-border-brand: var(--primitive-brand-600);       /* 포커스 입력, outline 버튼 */
-  --color-border-error: var(--primitive-error-500);       /* 에러 입력 */
+  --color-border-subtle:  var(--primitive-cool-neutral-100);
+  --color-border-default: var(--primitive-cool-neutral-200);
+  --color-border-strong:  var(--primitive-cool-neutral-300);
+  --color-border-brand:   var(--primitive-blue-600);
+  --color-border-error:   var(--primitive-red-500);
 
   /* --- Text --- */
-  --color-text-primary: var(--primitive-neutral-900);     /* 주요 텍스트 */
-  --color-text-secondary: var(--primitive-neutral-700);   /* 보조 텍스트 */
-  --color-text-muted: var(--primitive-neutral-500);       /* 흐린 텍스트 */
-  --color-text-placeholder: var(--primitive-neutral-400); /* placeholder */
-  --color-text-disabled: var(--primitive-neutral-400);    /* 비활성 */
-  --color-text-inverse: var(--primitive-neutral-0);       /* 어두운 배경 위 흰 텍스트 */
-  --color-text-brand: var(--primitive-brand-600);         /* 브랜드 색상 텍스트 */
-  --color-text-brand-subtle: var(--primitive-brand-700);  /* 진한 브랜드 텍스트 */
-  --color-text-error: var(--primitive-error-700);         /* 에러 메시지 */
+  --color-text-primary:     var(--primitive-cool-neutral-900);
+  --color-text-secondary:   var(--primitive-cool-neutral-700);
+  --color-text-muted:       var(--primitive-cool-neutral-500);
+  --color-text-placeholder: var(--primitive-cool-neutral-400);
+  --color-text-disabled:    var(--primitive-cool-neutral-400);
+  --color-text-inverse:     var(--primitive-white-100);
+  --color-text-brand:       var(--primitive-blue-600);
+  --color-text-brand-subtle: var(--primitive-blue-700);
+  --color-text-error:       var(--primitive-red-700);
 
   /* --- Brand / Interactive --- */
-  --color-brand-default: var(--primitive-brand-500);      /* 브랜드 기본 */
-  --color-brand-emphasis: var(--primitive-brand-600);     /* 버튼 배경, 주요 인터랙티브 */
-  --color-brand-strong: var(--primitive-brand-700);       /* 버튼 hover */
-  --color-brand-strongest: var(--primitive-brand-800);    /* 버튼 active */
+  --color-brand-default:   var(--primitive-blue-500);
+  --color-brand-emphasis:  var(--primitive-blue-600);
+  --color-brand-strong:    var(--primitive-blue-700);
+  --color-brand-strongest: var(--primitive-blue-800);
 
   /* --- Status: Success --- */
-  --color-status-success-bg: var(--primitive-success-50);
-  --color-status-success-icon: var(--primitive-success-500);
-  --color-status-success-text: var(--primitive-success-700);
+  --color-status-success-bg:   var(--primitive-green-50);
+  --color-status-success-icon: var(--primitive-green-500);
+  --color-status-success-text: var(--primitive-green-700);
 
   /* --- Status: Warning --- */
-  --color-status-warning-bg: var(--primitive-warning-50);
-  --color-status-warning-icon: var(--primitive-warning-500);
-  --color-status-warning-text: var(--primitive-warning-700);
+  --color-status-warning-bg:   var(--primitive-yellow-50);
+  --color-status-warning-icon: var(--primitive-yellow-500);
+  --color-status-warning-text: var(--primitive-yellow-700);
 
   /* --- Status: Error --- */
-  --color-status-error-bg: var(--primitive-error-50);
-  --color-status-error-icon: var(--primitive-error-500);
-  --color-status-error-text: var(--primitive-error-700);
+  --color-status-error-bg:   var(--primitive-red-50);
+  --color-status-error-icon: var(--primitive-red-500);
+  --color-status-error-text: var(--primitive-red-700);
 
   /* --- Status: Info --- */
-  --color-status-info-bg: var(--primitive-info-50);
-  --color-status-info-icon: var(--primitive-info-500);
-  --color-status-info-text: var(--primitive-info-700);
+  --color-status-info-bg:   var(--primitive-blue-50);
+  --color-status-info-icon: var(--primitive-blue-500);
+  --color-status-info-text: var(--primitive-blue-700);
 
   /* ============================================================
      TYPOGRAPHY
@@ -110,35 +244,35 @@
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
 
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
+  --text-xs:   0.75rem;
+  --text-sm:   0.875rem;
   --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --text-5xl: 3rem;
+  --text-lg:   1.125rem;
+  --text-xl:   1.25rem;
+  --text-2xl:  1.5rem;
+  --text-3xl:  1.875rem;
+  --text-4xl:  2.25rem;
+  --text-5xl:  3rem;
 
-  --font-regular: 400;
-  --font-medium: 500;
+  --font-regular:  400;
+  --font-medium:   500;
   --font-semibold: 600;
-  --font-bold: 700;
+  --font-bold:     700;
 
-  --leading-tight: 1.25;
-  --leading-normal: 1.5;
+  --leading-tight:   1.25;
+  --leading-normal:  1.5;
   --leading-relaxed: 1.625;
 
   /* ============================================================
      SPACING
      ============================================================ */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
   --space-10: 2.5rem;
   --space-12: 3rem;
   --space-16: 4rem;
@@ -148,22 +282,22 @@
   /* ============================================================
      BORDER RADIUS
      ============================================================ */
-  --radius-sm: 0.125rem;
+  --radius-sm:   0.125rem;
   --radius-base: 0.25rem;
-  --radius-md: 0.375rem;
-  --radius-lg: 0.5rem;
-  --radius-xl: 0.75rem;
-  --radius-2xl: 1rem;
+  --radius-md:   0.375rem;
+  --radius-lg:   0.5rem;
+  --radius-xl:   0.75rem;
+  --radius-2xl:  1rem;
   --radius-full: 9999px;
 
   /* ============================================================
      SHADOWS
      ============================================================ */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm:   0 1px 2px 0 rgb(0 0 0 / 0.05);
   --shadow-base: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-md:   0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg:   0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl:   0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
 
   /* ============================================================
      TRANSITIONS
