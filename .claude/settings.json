@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/hand/Desktop/design-system/.claude/hooks/check-design-tokens.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

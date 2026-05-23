@@ -26,7 +26,7 @@ export function ModalPage() {
             </>
           }
         >
-          <p style={{ color: 'var(--color-neutral-600)', fontSize: 'var(--text-sm)', lineHeight: 'var(--leading-relaxed)' }}>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: 'var(--text-sm)', lineHeight: 'var(--leading-relaxed)' }}>
             Are you sure you want to proceed? This action cannot be undone.
           </p>
         </Modal>
@@ -57,7 +57,7 @@ export function ModalPage() {
           ))}
         </Preview>
         <Modal open={open2} onClose={() => setOpen2(false)} title={`Size: ${size}`} size={size}>
-          <p style={{ color: 'var(--color-neutral-600)', fontSize: 'var(--text-sm)' }}>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: 'var(--text-sm)' }}>
             This modal is using the <strong>{size}</strong> size variant.
           </p>
         </Modal>

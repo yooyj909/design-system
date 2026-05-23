@@ -11,7 +11,7 @@
 }
 
 .modal {
-  background-color: var(--color-neutral-0);
+  background-color: var(--color-bg-canvas);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-xl);
   width: 100%;
@@ -31,14 +31,14 @@
   align-items: center;
   justify-content: space-between;
   padding: var(--space-5) var(--space-6);
-  border-bottom: 1px solid var(--color-neutral-100);
+  border-bottom: 1px solid var(--color-border-subtle);
   flex-shrink: 0;
 }
 
 .title {
   font-size: var(--text-lg);
   font-weight: var(--font-semibold);
-  color: var(--color-neutral-900);
+  color: var(--color-text-primary);
 }
 
 .closeButton {
@@ -50,7 +50,7 @@
   border: none;
   background: none;
   border-radius: var(--radius-md);
-  color: var(--color-neutral-500);
+  color: var(--color-text-muted);
   cursor: pointer;
   transition: background-color var(--transition-fast), color var(--transition-fast);
   font-size: 1.25rem;
@@ -58,8 +58,8 @@
 }
 
 .closeButton:hover {
-  background-color: var(--color-neutral-100);
-  color: var(--color-neutral-900);
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text-primary);
 }
 
 .body {
@@ -74,7 +74,7 @@
   justify-content: flex-end;
   gap: var(--space-3);
   padding: var(--space-4) var(--space-6);
-  border-top: 1px solid var(--color-neutral-100);
+  border-top: 1px solid var(--color-border-subtle);
   flex-shrink: 0;
 }
 

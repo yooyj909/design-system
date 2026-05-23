@@ -5,8 +5,8 @@
   position: sticky;
   top: 0;
   overflow-y: auto;
-  border-right: 1px solid var(--color-neutral-200);
-  background-color: var(--color-neutral-0);
+  border-right: 1px solid var(--color-border-default);
+  background-color: var(--color-bg-canvas);
   padding: var(--space-6) 0;
   display: flex;
   flex-direction: column;
@@ -14,19 +14,19 @@
 
 .logo {
   padding: 0 var(--space-5) var(--space-6);
-  border-bottom: 1px solid var(--color-neutral-100);
+  border-bottom: 1px solid var(--color-border-subtle);
   margin-bottom: var(--space-4);
 }
 
 .logoTitle {
   font-size: var(--text-lg);
   font-weight: var(--font-bold);
-  color: var(--color-neutral-900);
+  color: var(--color-text-primary);
 }
 
 .logoVersion {
   font-size: var(--text-xs);
-  color: var(--color-neutral-400);
+  color: var(--color-text-placeholder);
   margin-top: 2px;
 }
 
@@ -38,7 +38,7 @@
   padding: 0 var(--space-5) var(--space-2);
   font-size: var(--text-xs);
   font-weight: var(--font-semibold);
-  color: var(--color-neutral-400);
+  color: var(--color-text-placeholder);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -49,7 +49,7 @@
   gap: var(--space-2);
   padding: var(--space-2) var(--space-5);
   font-size: var(--text-sm);
-  color: var(--color-neutral-600);
+  color: var(--color-text-muted);
   border-radius: 0;
   transition: background-color var(--transition-fast), color var(--transition-fast);
   text-decoration: none;
@@ -61,13 +61,13 @@
 }
 
 .link:hover {
-  background-color: var(--color-neutral-50);
-  color: var(--color-neutral-900);
+  background-color: var(--color-bg-default);
+  color: var(--color-text-primary);
 }
 
 .link.active {
-  background-color: var(--color-primary-50);
-  color: var(--color-primary-700);
+  background-color: var(--color-bg-selected);
+  color: var(--color-text-brand-subtle);
   font-weight: var(--font-medium);
 }
 

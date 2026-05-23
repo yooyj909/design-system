@@ -2,7 +2,7 @@
   width: 100%;
   overflow-x: auto;
   border-radius: var(--radius-lg);
-  border: 1px solid var(--color-neutral-200);
+  border: 1px solid var(--color-border-default);
 }
 
 .table {
@@ -11,18 +11,18 @@
   font-size: var(--text-sm);
 }
 
-.thead { background-color: var(--color-neutral-50); }
+.thead { background-color: var(--color-bg-default); }
 
 .th {
   padding: var(--space-3) var(--space-4);
   text-align: left;
   font-weight: var(--font-semibold);
-  color: var(--color-neutral-500);
+  color: var(--color-text-muted);
   font-size: var(--text-xs);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   white-space: nowrap;
-  border-bottom: 1px solid var(--color-neutral-200);
+  border-bottom: 1px solid var(--color-border-default);
 }
 
 .th.sortable {
@@ -30,23 +30,23 @@
   user-select: none;
 }
 
-.th.sortable:hover { color: var(--color-neutral-900); }
+.th.sortable:hover { color: var(--color-text-primary); }
 
 .td {
   padding: var(--space-3) var(--space-4);
-  color: var(--color-neutral-700);
-  border-bottom: 1px solid var(--color-neutral-100);
+  color: var(--color-text-secondary);
+  border-bottom: 1px solid var(--color-border-subtle);
   vertical-align: middle;
 }
 
 .tr:last-child .td { border-bottom: none; }
 
-.tr:hover .td { background-color: var(--color-neutral-50); }
+.tr:hover .td { background-color: var(--color-bg-default); }
 
 .empty {
   padding: var(--space-12) var(--space-4);
   text-align: center;
-  color: var(--color-neutral-400);
+  color: var(--color-text-placeholder);
 }
 
 .sortIcon {
@@ -55,4 +55,4 @@
   opacity: 0.4;
 }
 
-.sortIcon.active { opacity: 1; color: var(--color-primary-600); }
+.sortIcon.active { opacity: 1; color: var(--color-brand-emphasis); }

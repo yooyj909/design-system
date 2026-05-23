@@ -8,11 +8,11 @@
 .label {
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
-  color: var(--color-neutral-700);
+  color: var(--color-text-secondary);
 }
 
 .required {
-  color: var(--color-error-500);
+  color: var(--color-status-error-icon);
   margin-left: 2px;
 }
 
@@ -26,26 +26,26 @@
   width: 100%;
   font-family: var(--font-sans);
   font-size: var(--text-sm);
-  color: var(--color-neutral-900);
-  background-color: var(--color-neutral-0);
-  border: 1.5px solid var(--color-neutral-300);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-canvas);
+  border: 1.5px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   outline: none;
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .input::placeholder {
-  color: var(--color-neutral-400);
+  color: var(--color-text-placeholder);
 }
 
 .input:focus {
-  border-color: var(--color-primary-500);
-  box-shadow: 0 0 0 3px var(--color-primary-100);
+  border-color: var(--color-brand-default);
+  box-shadow: 0 0 0 3px var(--color-bg-brand-light);
 }
 
 .input:disabled {
-  background-color: var(--color-neutral-100);
-  color: var(--color-neutral-400);
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text-disabled);
   cursor: not-allowed;
 }
 
@@ -54,23 +54,23 @@
 .md .input { padding: var(--space-2) var(--space-3); height: 2.5rem; }
 .lg .input { padding: var(--space-3) var(--space-4); height: 3rem; font-size: var(--text-base); }
 
-/* States */
+/* Error state */
 .error .input {
-  border-color: var(--color-error-500);
+  border-color: var(--color-border-error);
 }
 
 .error .input:focus {
-  box-shadow: 0 0 0 3px var(--color-error-50);
+  box-shadow: 0 0 0 3px var(--color-status-error-bg);
 }
 
 .helperText {
   font-size: var(--text-xs);
-  color: var(--color-neutral-500);
+  color: var(--color-text-muted);
 }
 
 .errorText {
   font-size: var(--text-xs);
-  color: var(--color-error-500);
+  color: var(--color-text-error);
 }
 
 /* With icons */
@@ -87,7 +87,7 @@
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--color-neutral-400);
+  color: var(--color-text-placeholder);
   display: flex;
   align-items: center;
   pointer-events: none;
