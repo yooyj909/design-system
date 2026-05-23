@@ -1,0 +1,126 @@
+.colorGroup { margin-bottom: var(--space-6); }
+
+.colorGroupLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-700);
+  margin-bottom: var(--space-3);
+}
+
+.colorRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.colorSwatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 60px;
+}
+
+.swatchColor {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgb(0 0 0 / 0.08);
+}
+
+.swatchName {
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-700);
+}
+
+.swatchVar {
+  font-size: 9px;
+  color: var(--color-neutral-400);
+  font-family: var(--font-mono);
+  text-align: center;
+  display: none;
+}
+
+.swatchColor:hover + .swatchName + .swatchVar { display: block; }
+
+.typeTable {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.typeRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+.typeMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+}
+
+.typeVar {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  background-color: var(--color-neutral-100);
+  padding: 2px 6px;
+  border-radius: var(--radius-base);
+  color: var(--color-primary-700);
+}
+
+.typeSize {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-400);
+}
+
+.typeSample {
+  color: var(--color-neutral-900);
+  line-height: 1.2;
+  flex: 1;
+}
+
+.spacingList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.spacingRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.spacingVar {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  background-color: var(--color-neutral-100);
+  padding: 2px 6px;
+  border-radius: var(--radius-base);
+  color: var(--color-primary-700);
+  min-width: 100px;
+}
+
+.spacingValue {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-400);
+  min-width: 40px;
+}
+
+.spacingBar {
+  display: flex;
+  align-items: center;
+}
+
+.spacingFill {
+  background-color: var(--color-primary-400);
+  border-radius: 2px;
+  min-width: 4px;
+  min-height: 4px;
+}

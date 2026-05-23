@@ -1,0 +1,97 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-700);
+}
+
+.required {
+  color: var(--color-error-500);
+  margin-left: 2px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--color-neutral-900);
+  background-color: var(--color-neutral-0);
+  border: 1.5px solid var(--color-neutral-300);
+  border-radius: var(--radius-md);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input::placeholder {
+  color: var(--color-neutral-400);
+}
+
+.input:focus {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+.input:disabled {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-400);
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.sm .input { padding: var(--space-1) var(--space-3); height: 2rem; font-size: var(--text-xs); }
+.md .input { padding: var(--space-2) var(--space-3); height: 2.5rem; }
+.lg .input { padding: var(--space-3) var(--space-4); height: 3rem; font-size: var(--text-base); }
+
+/* States */
+.error .input {
+  border-color: var(--color-error-500);
+}
+
+.error .input:focus {
+  box-shadow: 0 0 0 3px var(--color-error-50);
+}
+
+.helperText {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-500);
+}
+
+.errorText {
+  font-size: var(--text-xs);
+  color: var(--color-error-500);
+}
+
+/* With icons */
+.hasLeadingIcon .input {
+  padding-left: 2.25rem;
+}
+
+.hasTrailingIcon .input {
+  padding-right: 2.25rem;
+}
+
+.leadingIcon,
+.trailingIcon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-neutral-400);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.leadingIcon { left: var(--space-3); }
+.trailingIcon { right: var(--space-3); }
