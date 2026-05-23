@@ -181,62 +181,104 @@
 }
 
 /* ============================================================
-   LAYER 2: SEMANTIC TOKENS  (placeholder — 추후 확정 예정)
+   LAYER 2: SEMANTIC TOKENS  (Source of Truth: Figma MDS)
    의미 기반 토큰 — 컴포넌트에서 사용하는 유일한 색상 토큰.
    ============================================================ */
 :root {
-  /* --- Background --- */
-  --color-bg-canvas:       var(--primitive-white-100);
-  --color-bg-default:      var(--primitive-cool-neutral-50);
-  --color-bg-subtle:       var(--primitive-cool-neutral-100);
-  --color-bg-muted:        var(--primitive-cool-neutral-200);
-  --color-bg-brand-subtle: var(--primitive-blue-50);
-  --color-bg-brand-light:  var(--primitive-blue-100);
-  --color-bg-selected:     var(--primitive-blue-50);
+  /* ── Background / Basic ──────────────────────────────────── */
+  --color-bg-canvas:   var(--primitive-white-100);           /* Background/Basic/default */
+  --color-bg-default:  var(--primitive-cool-neutral-50);     /* Background/Basic/strong */
+  --color-bg-subtle:   var(--primitive-cool-neutral-100);    /* Background/Basic/stronger */
+  --color-bg-muted:    var(--primitive-cool-neutral-200);
 
-  /* --- Border --- */
-  --color-border-subtle:  var(--primitive-cool-neutral-100);
-  --color-border-default: var(--primitive-cool-neutral-200);
-  --color-border-strong:  var(--primitive-cool-neutral-300);
-  --color-border-brand:   var(--primitive-blue-600);
-  --color-border-error:   var(--primitive-red-500);
+  /* ── Background / Brand ──────────────────────────────────── */
+  --color-bg-brand-subtle: var(--primitive-cool-neutral-300); /* Background/Brand/weak */
+  --color-bg-brand-light:  var(--primitive-cool-neutral-100);
+  --color-bg-brand:        var(--primitive-cool-neutral-800); /* Background/Brand/default */
+  --color-bg-brand-strong: var(--primitive-cool-neutral-900); /* Background/Brand/strong */
+  --color-bg-selected:     var(--primitive-cool-neutral-100);
 
-  /* --- Text --- */
-  --color-text-primary:     var(--primitive-cool-neutral-900);
-  --color-text-secondary:   var(--primitive-cool-neutral-700);
-  --color-text-muted:       var(--primitive-cool-neutral-500);
+  /* ── Background / Accent ─────────────────────────────────── */
+  --color-bg-accent-orange-weak: var(--primitive-orange-50);  /* Background/Accent/Orange/weak */
+  --color-bg-accent-orange:      var(--primitive-orange-500); /* Background/Accent/Orange/default */
+  --color-bg-accent-cyan-weak:   var(--primitive-cyan-50);    /* Background/Accent/Cyan/weak */
+  --color-bg-accent-cyan:        var(--primitive-cyan-500);   /* Background/Accent/Cyan/default */
+  --color-bg-accent-violet-weak: var(--primitive-violet-50);  /* Background/Accent/Violet/weak */
+  --color-bg-accent-violet:      var(--primitive-violet-500); /* Background/Accent/Violet/default */
+  --color-bg-accent-pink-weak:   var(--primitive-pink-50);    /* Background/Accent/Pink/weak */
+  --color-bg-accent-pink:        var(--primitive-pink-500);   /* Background/Accent/Pink/default */
+
+  /* ── Background / Special ────────────────────────────────── */
+  --color-bg-disabled: var(--primitive-black-10);            /* Background/Disabled/default */
+  --color-bg-material: var(--primitive-black-30);            /* Background/Material/default (overlay) */
+
+  /* ── Foreground (Text & Icon) / Basic ───────────────────── */
+  --color-text-primary:     var(--primitive-cool-neutral-900); /* Foreground/Basic/default */
+  --color-text-secondary:   var(--primitive-cool-neutral-700); /* Foreground/Basic/weak */
+  --color-text-muted:       var(--primitive-cool-neutral-500); /* Foreground/Basic/weaker */
   --color-text-placeholder: var(--primitive-cool-neutral-400);
-  --color-text-disabled:    var(--primitive-cool-neutral-400);
-  --color-text-inverse:     var(--primitive-white-100);
-  --color-text-brand:       var(--primitive-blue-600);
-  --color-text-brand-subtle: var(--primitive-blue-700);
-  --color-text-error:       var(--primitive-red-700);
+  --color-text-disabled:    var(--primitive-black-15);         /* Foreground/Disabled/default */
+  --color-text-inverse:     var(--primitive-white-100);        /* Foreground/Basic/inverse */
 
-  /* --- Brand / Interactive --- */
-  --color-brand-default:   var(--primitive-blue-500);
-  --color-brand-emphasis:  var(--primitive-blue-600);
-  --color-brand-strong:    var(--primitive-blue-700);
-  --color-brand-strongest: var(--primitive-blue-800);
+  /* ── Foreground / Brand ──────────────────────────────────── */
+  --color-text-brand:        var(--primitive-cool-neutral-800); /* Foreground/Brand/default */
+  --color-text-brand-subtle: var(--primitive-cool-neutral-700);
 
-  /* --- Status: Success --- */
-  --color-status-success-bg:   var(--primitive-green-50);
-  --color-status-success-icon: var(--primitive-green-500);
-  --color-status-success-text: var(--primitive-green-700);
+  /* ── Foreground / Status ─────────────────────────────────── */
+  --color-text-error: var(--primitive-red-600); /* Foreground/Status/Danger/default */
 
-  /* --- Status: Warning --- */
-  --color-status-warning-bg:   var(--primitive-yellow-50);
-  --color-status-warning-icon: var(--primitive-yellow-500);
-  --color-status-warning-text: var(--primitive-yellow-700);
+  /* ── Foreground / Accent ─────────────────────────────────── */
+  --color-fg-accent-orange: var(--primitive-orange-600); /* Foreground/Accent/Orange/default */
+  --color-fg-accent-cyan:   var(--primitive-cyan-600);   /* Foreground/Accent/Cyan/default */
+  --color-fg-accent-violet: var(--primitive-violet-600); /* Foreground/Accent/Violet/default */
+  --color-fg-accent-pink:   var(--primitive-pink-600);   /* Foreground/Accent/Pink/default */
 
-  /* --- Status: Error --- */
-  --color-status-error-bg:   var(--primitive-red-50);
-  --color-status-error-icon: var(--primitive-red-500);
-  --color-status-error-text: var(--primitive-red-700);
+  /* ── Brand / Interactive ─────────────────────────────────── */
+  --color-brand-default:   var(--primitive-cool-neutral-800); /* Background/Brand/default */
+  --color-brand-emphasis:  var(--primitive-cool-neutral-800);
+  --color-brand-strong:    var(--primitive-cool-neutral-900); /* Background/Brand/strong */
+  --color-brand-strongest: var(--primitive-cool-neutral-950); /* Border/Brand/strong */
 
-  /* --- Status: Info --- */
-  --color-status-info-bg:   var(--primitive-blue-50);
-  --color-status-info-icon: var(--primitive-blue-500);
-  --color-status-info-text: var(--primitive-blue-700);
+  /* ── Border / Basic ──────────────────────────────────────── */
+  --color-border-subtle:   var(--primitive-cool-neutral-100); /* Border/Basic/weak */
+  --color-border-default:  var(--primitive-cool-neutral-200); /* Border/Basic/default */
+  --color-border-strong:   var(--primitive-cool-neutral-300); /* Border/Basic/strong */
+  --color-border-stronger: var(--primitive-cool-neutral-400); /* Border/Basic/stronger */
+
+  /* ── Border / Brand ──────────────────────────────────────── */
+  --color-border-brand:        var(--primitive-cool-neutral-500); /* Border/Brand/default */
+  --color-border-brand-strong: var(--primitive-cool-neutral-950); /* Border/Brand/strong */
+
+  /* ── Border / Status ─────────────────────────────────────── */
+  --color-border-error:                 var(--primitive-red-400);    /* Border/Status/Danger/strong */
+  --color-border-error-weak:            var(--primitive-red-200);    /* Border/Status/Danger/default */
+  --color-border-status-warning:        var(--primitive-yellow-400); /* Border/Status/Warning/strong */
+  --color-border-status-warning-weak:   var(--primitive-yellow-200); /* Border/Status/Warning/default */
+  --color-border-status-success:        var(--primitive-green-400);  /* Border/Status/Success/strong */
+  --color-border-status-success-weak:   var(--primitive-green-200);  /* Border/Status/Success/default */
+
+  /* ── Border / Accent ─────────────────────────────────────── */
+  --color-border-accent-orange: var(--primitive-orange-200); /* Border/Accent/Orange/default */
+  --color-border-accent-cyan:   var(--primitive-sky-200);    /* Border/Accent/Cyan/default */
+  --color-border-accent-violet: var(--primitive-violet-200); /* Border/Accent/Violet/default */
+  --color-border-accent-pink:   var(--primitive-pink-200);   /* Border/Accent/Pink/default */
+
+  /* ── Status ──────────────────────────────────────────────── */
+  --color-status-success-bg:   var(--primitive-green-50);    /* Background/Status/Success/weak */
+  --color-status-success-icon: var(--primitive-green-500);   /* Background/Status/Success/default */
+  --color-status-success-text: var(--primitive-green-600);   /* Foreground/Status/Success/default */
+
+  --color-status-warning-bg:   var(--primitive-yellow-50);   /* Background/Status/Warning/weak */
+  --color-status-warning-icon: var(--primitive-yellow-500);  /* Background/Status/Warning/default */
+  --color-status-warning-text: var(--primitive-yellow-600);  /* Foreground/Status/Warning/default */
+
+  --color-status-error-bg:   var(--primitive-red-50);        /* Background/Status/Danger/weak */
+  --color-status-error-icon: var(--primitive-red-500);       /* Background/Status/Danger/default */
+  --color-status-error-text: var(--primitive-red-600);       /* Foreground/Status/Danger/default */
+
+  --color-status-info-bg:   var(--primitive-cyan-50);
+  --color-status-info-icon: var(--primitive-cyan-500);
+  --color-status-info-text: var(--primitive-cyan-600);
 
   /* ============================================================
      TYPOGRAPHY
