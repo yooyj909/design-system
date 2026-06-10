@@ -6,7 +6,7 @@
   top: 0;
   overflow-y: auto;
   border-right: 1px solid var(--color-border-default);
-  background-color: var(--color-bg-canvas);
+  background-color: var(--color-bg-default);
   padding: var(--spacing-300) 0;
   display: flex;
   flex-direction: column;
@@ -14,19 +14,19 @@
 
 .logo {
   padding: 0 var(--spacing-250) var(--spacing-300);
-  border-bottom: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-weak);
   margin-bottom: var(--spacing-200);
 }
 
 .logoTitle {
   font-size: var(--text-lg);
   font-weight: var(--font-bold);
-  color: var(--color-text-primary);
+  color: var(--color-fg-default);
 }
 
 .logoVersion {
   font-size: var(--text-xs);
-  color: var(--color-text-placeholder);
+  color: var(--color-fg-weaker);
   margin-top: 2px;
 }
 
@@ -38,7 +38,7 @@
   padding: 0 var(--spacing-250) var(--spacing-100);
   font-size: var(--text-xs);
   font-weight: var(--font-semibold);
-  color: var(--color-text-placeholder);
+  color: var(--color-fg-weaker);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -49,7 +49,7 @@
   gap: var(--spacing-100);
   padding: var(--spacing-100) var(--spacing-250);
   font-size: var(--text-sm);
-  color: var(--color-text-muted);
+  color: var(--color-fg-weaker);
   border-radius: 0;
   transition: background-color var(--transition-fast), color var(--transition-fast);
   text-decoration: none;
@@ -61,13 +61,13 @@
 }
 
 .link:hover {
-  background-color: var(--color-bg-default);
-  color: var(--color-text-primary);
+  background-color: var(--color-bg-strong);
+  color: var(--color-fg-default);
 }
 
 .link.active {
-  background-color: var(--color-bg-selected);
-  color: var(--color-text-brand-subtle);
+  background-color: var(--color-bg-brand-weak);
+  color: var(--color-fg-weak);
   font-weight: var(--font-medium);
 }
 

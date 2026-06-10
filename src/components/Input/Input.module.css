@@ -8,11 +8,11 @@
 .label {
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
-  color: var(--color-text-secondary);
+  color: var(--color-fg-weak);
 }
 
 .required {
-  color: var(--color-status-error-icon);
+  color: var(--color-fg-status-danger);
   margin-left: 2px;
 }
 
@@ -26,8 +26,8 @@
   width: 100%;
   font-family: var(--font-sans);
   font-size: var(--text-sm);
-  color: var(--color-text-primary);
-  background-color: var(--color-bg-canvas);
+  color: var(--color-fg-default);
+  background-color: var(--color-bg-default);
   border: 1.5px solid var(--color-border-strong);
   border-radius: var(--radius-200);
   outline: none;
@@ -35,17 +35,17 @@
 }
 
 .input::placeholder {
-  color: var(--color-text-placeholder);
+  color: var(--color-fg-weaker);
 }
 
 .input:focus {
-  border-color: var(--color-brand-default);
-  box-shadow: 0 0 0 3px var(--color-bg-brand-light);
+  border-color: var(--color-border-brand);
+  box-shadow: 0 0 0 3px var(--color-bg-brand-weak);
 }
 
 .input:disabled {
-  background-color: var(--color-bg-subtle);
-  color: var(--color-text-disabled);
+  background-color: var(--color-bg-stronger);
+  color: var(--color-fg-disabled);
   cursor: not-allowed;
 }
 
@@ -56,21 +56,21 @@
 
 /* Error state */
 .error .input {
-  border-color: var(--color-border-error);
+  border-color: var(--color-border-status-danger-strong);
 }
 
 .error .input:focus {
-  box-shadow: 0 0 0 3px var(--color-status-error-bg);
+  box-shadow: 0 0 0 3px var(--color-bg-status-danger-weak);
 }
 
 .helperText {
   font-size: var(--text-xs);
-  color: var(--color-text-muted);
+  color: var(--color-fg-weaker);
 }
 
 .errorText {
   font-size: var(--text-xs);
-  color: var(--color-text-error);
+  color: var(--color-fg-status-danger);
 }
 
 /* With icons */
@@ -87,7 +87,7 @@
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--color-text-placeholder);
+  color: var(--color-fg-weaker);
   display: flex;
   align-items: center;
   pointer-events: none;

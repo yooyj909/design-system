@@ -74,7 +74,7 @@ export function TablePage() {
                 { key: 'email', header: 'Email' },
               ]}
               data={[]}
-              keyExtractor={(row: any) => row.id}
+              keyExtractor={(_, i) => i}
               emptyText="No users found"
             />
           </div>

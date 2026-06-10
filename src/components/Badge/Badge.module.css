@@ -16,28 +16,28 @@
 
 /* Variants */
 .neutral {
-  background-color: var(--color-bg-subtle);
-  color: var(--color-text-secondary);
+  background-color: var(--color-bg-stronger);
+  color: var(--color-fg-weak);
 }
 
 .primary {
-  background-color: var(--color-bg-brand-light);
-  color: var(--color-text-brand-subtle);
+  background-color: var(--color-bg-brand-weak);
+  color: var(--color-fg-weak);
 }
 
 .success {
-  background-color: var(--color-status-success-bg);
-  color: var(--color-status-success-text);
+  background-color: var(--color-bg-status-success-weak);
+  color: var(--color-fg-status-success);
 }
 
 .warning {
-  background-color: var(--color-status-warning-bg);
-  color: var(--color-status-warning-text);
+  background-color: var(--color-bg-status-warning-weak);
+  color: var(--color-fg-status-warning);
 }
 
 .error {
-  background-color: var(--color-status-error-bg);
-  color: var(--color-status-error-text);
+  background-color: var(--color-bg-status-danger-weak);
+  color: var(--color-fg-status-danger);
 }
 
 .dot {

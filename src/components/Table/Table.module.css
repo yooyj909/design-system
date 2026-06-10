@@ -11,13 +11,13 @@
   font-size: var(--text-sm);
 }
 
-.thead { background-color: var(--color-bg-default); }
+.thead { background-color: var(--color-bg-strong); }
 
 .th {
   padding: var(--spacing-150) var(--spacing-200);
   text-align: left;
   font-weight: var(--font-semibold);
-  color: var(--color-text-muted);
+  color: var(--color-fg-weaker);
   font-size: var(--text-xs);
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -30,23 +30,23 @@
   user-select: none;
 }
 
-.th.sortable:hover { color: var(--color-text-primary); }
+.th.sortable:hover { color: var(--color-fg-default); }
 
 .td {
   padding: var(--spacing-150) var(--spacing-200);
-  color: var(--color-text-secondary);
-  border-bottom: 1px solid var(--color-border-subtle);
+  color: var(--color-fg-weak);
+  border-bottom: 1px solid var(--color-border-weak);
   vertical-align: middle;
 }
 
 .tr:last-child .td { border-bottom: none; }
 
-.tr:hover .td { background-color: var(--color-bg-default); }
+.tr:hover .td { background-color: var(--color-bg-strong); }
 
 .empty {
   padding: var(--spacing-600) var(--spacing-200);
   text-align: center;
-  color: var(--color-text-placeholder);
+  color: var(--color-fg-weaker);
 }
 
 .sortIcon {
@@ -55,4 +55,4 @@
   opacity: 0.4;
 }
 
-.sortIcon.active { opacity: 1; color: var(--color-brand-emphasis); }
+.sortIcon.active { opacity: 1; color: var(--color-fg-brand); }

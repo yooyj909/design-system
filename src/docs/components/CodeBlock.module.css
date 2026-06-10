@@ -5,8 +5,8 @@
 }
 
 .pre {
-  background-color: var(--color-text-primary);
-  color: var(--color-bg-subtle);
+  background-color: var(--color-fg-default);
+  color: var(--color-bg-stronger);
   padding: var(--spacing-200) var(--spacing-250);
   overflow-x: auto;
   font-family: var(--font-mono);
@@ -22,13 +22,13 @@
   padding: var(--spacing-50) var(--spacing-100);
   font-size: var(--text-xs);
   font-family: var(--font-sans);
-  background-color: var(--color-text-secondary);
-  color: var(--color-bg-muted);
+  background-color: var(--color-fg-weak);
+  color: var(--color-bg-stronger);
   border: none;
   border-radius: var(--radius-100);
   cursor: pointer;
   transition: background-color var(--transition-fast);
 }
 
-.copyBtn:hover { background-color: var(--color-text-muted); }
-.copyBtn.copied { background-color: var(--color-status-success-text); color: var(--color-text-inverse); }
+.copyBtn:hover { background-color: var(--color-fg-weaker); }
+.copyBtn.copied { background-color: var(--color-fg-status-success); color: var(--color-fg-inverse); }

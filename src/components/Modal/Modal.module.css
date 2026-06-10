@@ -11,7 +11,7 @@
 }
 
 .modal {
-  background-color: var(--color-bg-canvas);
+  background-color: var(--color-bg-default);
   border-radius: var(--radius-400);
   box-shadow: var(--shadow-xl);
   width: 100%;
@@ -31,14 +31,14 @@
   align-items: center;
   justify-content: space-between;
   padding: var(--spacing-250) var(--spacing-300);
-  border-bottom: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-weak);
   flex-shrink: 0;
 }
 
 .title {
   font-size: var(--text-lg);
   font-weight: var(--font-semibold);
-  color: var(--color-text-primary);
+  color: var(--color-fg-default);
 }
 
 .closeButton {
@@ -50,7 +50,7 @@
   border: none;
   background: none;
   border-radius: var(--radius-200);
-  color: var(--color-text-muted);
+  color: var(--color-fg-weaker);
   cursor: pointer;
   transition: background-color var(--transition-fast), color var(--transition-fast);
   font-size: 1.25rem;
@@ -58,8 +58,8 @@
 }
 
 .closeButton:hover {
-  background-color: var(--color-bg-subtle);
-  color: var(--color-text-primary);
+  background-color: var(--color-bg-stronger);
+  color: var(--color-fg-default);
 }
 
 .body {
@@ -74,7 +74,7 @@
   justify-content: flex-end;
   gap: var(--spacing-150);
   padding: var(--spacing-200) var(--spacing-300);
-  border-top: 1px solid var(--color-border-subtle);
+  border-top: 1px solid var(--color-border-weak);
   flex-shrink: 0;
 }
 

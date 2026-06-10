@@ -8,7 +8,7 @@
   top: calc(100% + var(--spacing-50));
   left: 0;
   min-width: 160px;
-  background-color: var(--color-bg-canvas);
+  background-color: var(--color-bg-default);
   border: 1px solid var(--color-border-default);
   border-radius: var(--radius-300);
   box-shadow: var(--shadow-lg);
@@ -30,7 +30,7 @@
   padding: var(--spacing-100) var(--spacing-150);
   font-family: var(--font-sans);
   font-size: var(--text-sm);
-  color: var(--color-text-secondary);
+  color: var(--color-fg-weak);
   background: none;
   border: none;
   cursor: pointer;
@@ -39,16 +39,16 @@
 }
 
 .item:hover {
-  background-color: var(--color-bg-default);
-  color: var(--color-text-primary);
+  background-color: var(--color-bg-strong);
+  color: var(--color-fg-default);
 }
 
 .item.danger {
-  color: var(--color-status-error-text);
+  color: var(--color-fg-status-danger);
 }
 
 .item.danger:hover {
-  background-color: var(--color-status-error-bg);
+  background-color: var(--color-bg-status-danger-weak);
 }
 
 .item:disabled {
@@ -58,7 +58,7 @@
 
 .divider {
   height: 1px;
-  background-color: var(--color-border-subtle);
+  background-color: var(--color-border-weak);
   margin: var(--spacing-50) 0;
 }
 
@@ -66,7 +66,7 @@
   padding: var(--spacing-100) var(--spacing-150) var(--spacing-50);
   font-size: var(--text-xs);
   font-weight: var(--font-semibold);
-  color: var(--color-text-placeholder);
+  color: var(--color-fg-weaker);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }

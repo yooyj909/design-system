@@ -29,7 +29,7 @@ export function CardPage() {
           <Card style={{ width: 300 }}>
             <Card.Header title="Card Title" description="Supporting description text" />
             <Card.Body>
-              <p style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-secondary)' }}>
+              <p style={{ fontSize: 'var(--text-sm)', color: 'var(--color-fg-weak)' }}>
                 This is the main content area of the card. You can put anything here.
               </p>
             </Card.Body>
@@ -57,7 +57,7 @@ export function CardPage() {
               action={<Badge variant="success" dot>Live</Badge>}
             />
             <Card.Body>
-              <p style={{ fontSize: 'var(--text-sm)', color: 'var(--color-text-secondary)' }}>
+              <p style={{ fontSize: 'var(--text-sm)', color: 'var(--color-fg-weak)' }}>
                 Clickable cards elevate on hover.
               </p>
             </Card.Body>

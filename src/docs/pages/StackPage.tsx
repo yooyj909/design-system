@@ -5,8 +5,8 @@ import { CodeBlock } from '../components/CodeBlock';
 const Box = ({ children, style }: { children: React.ReactNode; style?: React.CSSProperties }) => (
   <div style={{
     padding: '0.5rem 1rem',
-    background: 'var(--color-bg-brand-light)',
-    color: 'var(--color-text-brand-subtle)',
+    background: 'var(--color-bg-brand-weak)',
+    color: 'var(--color-fg-weak)',
     borderRadius: 'var(--radius-200)',
     fontSize: 'var(--text-sm)',
     fontWeight: 'var(--font-medium)',
